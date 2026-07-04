@@ -1,0 +1,7 @@
+diffusers>=0.31.0
+transformers>=4.46.0
+accelerate>=1.0.0
+gradio>=5.0.0
+deep-translator>=1.11.0
+safetensors
+Pillow
